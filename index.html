@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budi dan Raka</title>
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(#83d9ff, #e7f8ff);
+  font-family: Arial;
+  text-align: center;
+  overflow: hidden;
+}
+h2 { color: #243b53; padding-top: 20px; }
+.scene {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 65px;
+  height: 65vh;
+}
+.person {
+  position: relative;
+  width: 95px;
+  height: 190px;
+  animation: bounce .5s infinite alternate;
+}
+.raka { animation-delay: .25s; }
+.head {
+  position: absolute;
+  top: 0;
+  left: 15px;
+  width: 65px;
+  height: 70px;
+  border-radius: 48%;
+  background: #ffc99b;
+  border: 3px solid #38251c;
+}
+.hair {
+  position: absolute;
+  top: -5px;
+  left: 12px;
+  width: 68px;
+  height: 28px;
+  background: #302018;
+  border-radius: 50% 50% 15% 15%;
+}
+.eye {
+  position: absolute;
+  top: 27px;
+  left: 16px;
+  width: 7px;
+  height: 9px;
+  background: #222;
+  border-radius: 50%;
+  box-shadow: 25px 0 #222;
+}
+.mouth {
+  position: absolute;
+  top: 48px;
+  left: 27px;
+  width: 13px;
+  height: 6px;
+  border-bottom: 3px solid #8c302c;
+  border-radius: 50%;
+  animation: talk .3s infinite alternate;
+}
+.body {
+  position: absolute;
+  top: 72px;
+  left: 18px;
+  width: 62px;
+  height: 65px;
+  border-radius: 15px;
+  background: #ed4141;
+}
+.raka .body { background: #2479e8; }
+.arm {
+  position: absolute;
+  top: 78px;
+  width: 14px;
+  height: 55px;
+  background: #ffc99b;
+  border-radius: 15px;
+  animation: swing .5s infinite alternate;
+}
+.left { left: 5px; }
+.right { right: 5px; }
+.leg {
+  position: absolute;
+  top: 132px;
+  width: 18px;
+  height: 53px;
+  background: #26364c;
+  border-radius: 10px;
+  animation: walk .4s infinite alternate;
+}
+.leg.one { left: 25px; }
+.leg.two { right: 25px; animation-delay: .2s; }
+.bubble {
+  background: white;
+  border-radius: 15px;
+  padding: 12px;
+  margin: 10px auto;
+  max-width: 270px;
+  font-weight: bold;
+}
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-12px); }
+}
+@keyframes walk {
+  from { transform: rotate(-15deg); }
+  to { transform: rotate(15deg); }
+}
+@keyframes swing {
+  from { transform: rotate(-20deg); }
+  to { transform: rotate(20deg); }
+}
+@keyframes talk {
+  from { height: 3px; }
+  to { height: 12px; }
+}
+</style>
+</head>
+<body>
+<h2>BUdi DAN RAKA 😂</h2>
+<div class="bubble">Budi: Rak, kamu pintar nggak?</div>
+<div class="scene">
+  <div class="person">
+    <div class="head">
+      <div class="hair"></div>
+      <div class="eye"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="body"></div>
+    <div class="arm left"></div>
+    <div class="arm right"></div>
+    <div class="leg one"></div>
+    <div class="leg two"></div>
+  </div>
+  <div class="person raka">
+    <div class="head">
+      <div class="hair"></div>
+      <div class="eye"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="body"></div>
+    <div class="arm left"></div>
+    <div class="arm right"></div>
+    <div class="leg one"></div>
+    <div class="leg two"></div>
+  </div>
+</div>
+<div class="bubble">Raka: Pintar dong... kalau tidur! 🤣</div>
+</body>
+</html>
